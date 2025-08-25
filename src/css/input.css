@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Import Google Fonts for Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+
+
+/* Custom Font Faces - Somar Font */
+@font-face {
+    font-family: 'Somar';
+    src: url('./fonts/Somar-Light.otf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Somar';
+    src: url('./fonts/Somar-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Somar';
+    src: url('./fonts/Somar-SemiBold.otf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Somar';
+    src: url('./fonts/Somar-ExtraBold.otf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Custom theme configuration for Tailwind v4 */
+@theme {
+  --color-custom-green: #46803F;
+  --color-custom-teal: #00B38B;
+  --color-custom-cyan: #59BEC9;
+  --color-custom-orange: #D19400;
+  
+  --font-family-somar: 'Somar', ui-sans-serif, system-ui, sans-serif;
+  --font-family-inter: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
