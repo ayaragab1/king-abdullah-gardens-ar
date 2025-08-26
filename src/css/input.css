@@ -38,6 +38,33 @@
     font-display: swap;
 }
 
+
+/* Custom Font Faces - Ariana Font */
+@font-face {
+    font-family: 'Ariana';
+    src: url('./fonts/ArianaLight.otf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Ariana';
+    src: url('./fonts/ArianaRegular.otf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Ariana';
+    src: url('./fonts/ArianaBold.otf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+
 /* Custom theme configuration for Tailwind v4 */
 @theme {
   --color-custom-green: #46803F;
